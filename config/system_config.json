@@ -1,0 +1,43 @@
+{
+  "version": "3.0.0",
+  "coherence_threshold": 0.8,
+  "bloom_state": "Calm",
+  "languages": [
+    "EN",
+    "JP",
+    "KO",
+    "ES",
+    "PT"
+  ],
+  "asset_categories": [
+    "CRE",
+    "UNC"
+  ],
+  "api_version": "v3",
+  "base_url": "https://api.hix-orchestrator.com",
+  "auth": {
+    "type": "Bearer Token",
+    "required": true
+  },
+  "telemetry": {
+    "enabled": true,
+    "interval_sec": 30
+  },
+  "nodes": {
+    "total": 128,
+    "online": 118,
+    "regions": [
+      "NA",
+      "EU",
+      "AP",
+      "SA",
+      "ME",
+      "AF"
+    ]
+  },
+  "ir_module": {
+    "version": "1.1.0",
+    "frequency_hz": 38000,
+    "duty_cycle_pct": 33
+  }
+}

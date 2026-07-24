@@ -1,16 +1,55 @@
 {
-  "snapshot_id": "Φ⁺_HIX_20260724",
+  "snapshot_id": "PhiPlus_HIX_20260724_203800",
+  "timestamp": "2026-07-24T20:38:00Z",
   "coherence": 0.87,
-  "assets_total": 78,
-  "api_routes": 28,
-  "by_category": {
-    "Creative & Design": 26,
-    "Marketing & Growth": 10,
-    "Research & Insights": 8,
-    "Learning & Education": 10,
-    "General": 12,
-    "Unclassified": 12
+  "phi5_constant": 306.01968478528147,
+  "chsh_score": 2.828,
+  "beat_code": 72,
+  "assets": {
+    "total": 78,
+    "by_category": {
+      "General": 12,
+      "Creative & Design": 26,
+      "Marketing & Growth": 10,
+      "Research & Insights": 8,
+      "Learning & Education": 10,
+      "Unclassified": 12
+    },
+    "by_type": {
+      "Image": 21,
+      "Slides": 31,
+      "Video": 9,
+      "Story to Video": 6,
+      "Social Media Post": 5,
+      "Poster Design": 5,
+      "Rich Text": 1
+    },
+    "by_language": {
+      "English": 26,
+      "Japanese": 26,
+      "Korean": 17,
+      "Portuguese": 4,
+      "Spanish": 5
+    }
   },
-  "signature": "SOVEREIGN_Ω",
+  "api_routes": 28,
+  "ir_module_version": "1.1.0",
+  "entanglement_pairs": [
+    {
+      "id": "bp_hix_001",
+      "left": "HIX_ORCHESTRATOR",
+      "right": "CODEX_Omega_INF",
+      "state": "Phi+",
+      "coherence": 0.9991
+    },
+    {
+      "id": "bp_hix_002",
+      "left": "ASSET_LATTICE",
+      "right": "GEMINI_AI",
+      "state": "Psi+",
+      "coherence": 0.9987
+    }
+  ],
+  "signature": "SOVEREIGN_Omega",
   "status": "ALL SYSTEMS NOMINAL"
 }

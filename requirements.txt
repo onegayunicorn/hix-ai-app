@@ -1,0 +1,9 @@
+PyYAML>=6.0
+requests>=2.31
+jsonschema>=4.19
+python-dotenv>=1.0
+pyserial>=3.5
+numpy>=1.26
+pandas>=2.1
+pytest>=7.4
+black>=23.10

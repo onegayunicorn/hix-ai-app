@@ -1,0 +1,173 @@
+{
+  "version": "3.0.0",
+  "routes": [
+    {
+      "id": "R01",
+      "method": "REST/JSON",
+      "endpoint": "/api/v3/service_1",
+      "description": "Core Service Node 1 Access"
+    },
+    {
+      "id": "R02",
+      "method": "REST/JSON",
+      "endpoint": "/api/v3/service_2",
+      "description": "Core Service Node 2 Access"
+    },
+    {
+      "id": "R03",
+      "method": "REST/JSON",
+      "endpoint": "/api/v3/service_3",
+      "description": "Asset Indexing Service"
+    },
+    {
+      "id": "R04",
+      "method": "REST/JSON",
+      "endpoint": "/api/v3/service_4",
+      "description": "Telemetry Data Stream"
+    },
+    {
+      "id": "R05",
+      "method": "REST/JSON",
+      "endpoint": "/api/v3/service_5",
+      "description": "Multi-Language Engine Hook"
+    },
+    {
+      "id": "R06",
+      "method": "REST/JSON",
+      "endpoint": "/api/v3/service_6",
+      "description": "IR Module Control"
+    },
+    {
+      "id": "R07",
+      "method": "REST/JSON",
+      "endpoint": "/api/v3/service_7",
+      "description": "Asset Management CRUD"
+    },
+    {
+      "id": "R08",
+      "method": "REST/JSON",
+      "endpoint": "/api/v3/service_8",
+      "description": "User Authentication"
+    },
+    {
+      "id": "R09",
+      "method": "REST/JSON",
+      "endpoint": "/api/v3/service_9",
+      "description": "Protocol Translation"
+    },
+    {
+      "id": "R10",
+      "method": "REST/JSON",
+      "endpoint": "/api/v3/service_10",
+      "description": "Log Aggregation"
+    },
+    {
+      "id": "R11",
+      "method": "REST/JSON",
+      "endpoint": "/api/v3/service_11",
+      "description": "Monitoring Dashboard"
+    },
+    {
+      "id": "R12",
+      "method": "REST/JSON",
+      "endpoint": "/api/v3/service_12",
+      "description": "Alert Management"
+    },
+    {
+      "id": "R13",
+      "method": "REST/JSON",
+      "endpoint": "/api/v3/service_13",
+      "description": "Resource Allocation"
+    },
+    {
+      "id": "R14",
+      "method": "REST/JSON",
+      "endpoint": "/api/v3/service_14",
+      "description": "Storage Gateway"
+    },
+    {
+      "id": "R15",
+      "method": "REST/JSON",
+      "endpoint": "/api/v3/service_15",
+      "description": "Asset Retrieval"
+    },
+    {
+      "id": "R16",
+      "method": "REST/JSON",
+      "endpoint": "/api/v3/service_16",
+      "description": "Protocol Registry"
+    },
+    {
+      "id": "R17",
+      "method": "REST/JSON",
+      "endpoint": "/api/v3/service_17",
+      "description": "Device Discovery"
+    },
+    {
+      "id": "R18",
+      "method": "REST/JSON",
+      "endpoint": "/api/v3/service_18",
+      "description": "Firmware Update"
+    },
+    {
+      "id": "R19",
+      "method": "REST/JSON",
+      "endpoint": "/api/v3/service_19",
+      "description": "Telemetry Export"
+    },
+    {
+      "id": "R20",
+      "method": "REST/JSON",
+      "endpoint": "/api/v3/service_20",
+      "description": "Node Management"
+    },
+    {
+      "id": "R21",
+      "method": "REST/JSON",
+      "endpoint": "/api/v3/service_21",
+      "description": "Language Engine"
+    },
+    {
+      "id": "R22",
+      "method": "REST/JSON",
+      "endpoint": "/api/v3/service_22",
+      "description": "Coherence Monitor"
+    },
+    {
+      "id": "R23",
+      "method": "REST/JSON",
+      "endpoint": "/api/v3/service_23",
+      "description": "Asset Sync"
+    },
+    {
+      "id": "R24",
+      "method": "REST/JSON",
+      "endpoint": "/api/v3/service_24",
+      "description": "IR Command Library"
+    },
+    {
+      "id": "R25",
+      "method": "REST/JSON",
+      "endpoint": "/api/v3/service_25",
+      "description": "Signal Analysis"
+    },
+    {
+      "id": "R26",
+      "method": "REST/JSON",
+      "endpoint": "/api/v3/service_26",
+      "description": "Device Registry"
+    },
+    {
+      "id": "R27",
+      "method": "REST/JSON",
+      "endpoint": "/api/v3/service_27",
+      "description": "Event Logging"
+    },
+    {
+      "id": "R28",
+      "method": "REST/JSON",
+      "endpoint": "/api/v3/service_28",
+      "description": "System Health"
+    }
+  ]
+}
