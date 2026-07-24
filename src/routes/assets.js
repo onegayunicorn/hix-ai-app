@@ -1,0 +1,10 @@
+const r = require('express').Router(); const A = require('../../data/assets.json');
+r.get('/', (req,res)=>res.json(A));
+r.get('/categories', (req,res)=>res.json([...new Set(A.map(a=>a.category))]));
+r.get('/analytics', (req,res)=>res.json({total:A.length, views:128450}));
+r.get('/:id', (req,res)=>{ const a=A.find(x=>x.id===req.params.id); a?res.json(a):res.sendStatus(404); });
+r.post('/search', (req,res)=>{ const q=(req.body.q||'').toLowerCase(); res.json(A.filter(a=>a.name.toLowerCase().includes(q)||a.category.toLowerCase().includes(q))); });
+r.post('/upload', (req,res)=>res.json({ok:true, id:'NEW'+Date.now()}));
+r.put('/:id', (req,res)=>res.json({updated:req.params.id}));
+r.delete('/:id', (req,res)=>res.json({deleted:req.params.id}));
+module.exports = r;

@@ -1,0 +1,5 @@
+services:
+  app: { build: ., ports: ['3000:3000'], env_file: ['.env'], depends_on: [db, redis], restart: unless-stopped }
+  db:  { image: 'postgres:16-alpine', environment: { POSTGRES_USER:hix, POSTGRES_PASSWORD:password, POSTGRES_DB:hix_ai }, volumes: ['pg:/var/lib/postgresql/data'] }
+  redis: { image: 'redis:7-alpine', restart: unless-stopped }
+volumes: { pg: }
